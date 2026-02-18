@@ -1,0 +1,23 @@
+{
+    "name": "T",
+    "chunk_size": 100,
+    "mesh_mode": false,
+    "short_mac": true,
+    "debug": true,
+    "connector": {
+      "spi_bus": 1,
+      "clk": 5,
+      "mosi": 6,
+      "miso": 3,
+      "cs": 7,
+      "irq": 33,
+      "rst": 8,
+      "gpio": 34,
+      "sf": 7,
+      "freq": 868,
+      "tcxoVoltage": 1.6,
+      "min_timeout": 0.5,
+      "max_timeout": 12,
+      "debug": true
+    }
+}

@@ -21,14 +21,14 @@ ls /dev/tty.*
 
 For Linux:
 ```bash
-ls /dev/ttyUSB*
+ls /dev/ttyUSB* or ls /dev/ttyACM*
 ```
 
 ### 3. Erase the Flash Memory
 
 Erase the existing flash memory on the device:
 ```bash
-esptool.py --chip esp32s3 --port /dev/cu.usbmodem101 erase_flash
+esptool.py --chip esp32s3 --port /dev/cu.usbmodem101 erase_flash (use erase-flash, erase_flash is deprecated)
 ```
 Replace /dev/cu.usbmodem101 with the actual port identified earlier.
 
@@ -36,7 +36,7 @@ Replace /dev/cu.usbmodem101 with the actual port identified earlier.
 
 Flash the new firmware onto the LILYGO T3S3 board:
 ```bash
-esptool.py --chip esp32s3 --port /dev/cu.usbmodem101 write_flash -z 0x0 build-ESP32_GENERIC_S3/firmware.bin
+esptool.py --chip esp32s3 --port /dev/cu.usbmodem101 write_flash -z 0x0 build-ESP32_GENERIC_S3/firmware.bin (use write-flash, write_flash is deprecated, adjust path for firmware location firmware/T3S3/firmware.bin)
 ```
 Again, replace /dev/cu.usbmodem101 with your actual port.
 
